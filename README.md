@@ -1,6 +1,7 @@
 # Car-Counter-using-Yolo
 
-**Project Overview**
+**Project Overview**: 
+
 The Baggage Counting Using Camera Video Analytics project aims to automatically detect, track, and count baggage items from video streams using computer vision and deep learning techniques. The system analyzes real-time or recorded video footage captured from cameras installed in environments such as airports, railway stations, bus terminals, and logistics hubs, where large volumes of baggage movement occur.
 
 Manual baggage counting in such high-traffic areas is inefficient, time-consuming, and prone to human error. To overcome these limitations, this project uses a camera-based automated solution that processes video frames in real time and provides accurate baggage count information.
